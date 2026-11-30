@@ -15,7 +15,7 @@ The objective of this HR Interactive Dashboard is to provide a comprehensive ove
 1. Average Salary: Displays the overall mean salary across all employees (e.g., $82,041.1).
 2. Average Age:Shows the mean age of employees (e.g., 41 years).
 3. Max Salary: Highlights the highest recorded salary (which is $168321.25).
-4. Min Salary: Shows the lowest recorded salary (which is $1368).
+4. Min Salary: Shows the lowest recorded salary (which is $13600).
 5. Employee Count by Department: Monitors headcount across departments (e.g., 224 employees in Sales).
 6. Gender Distribution: Displays the gender split within the organization (e.g., 55% Male, 45% Female).
 
