@@ -8,10 +8,10 @@ The objective of this HR Interactive Dashboard is to provide a comprehensive ove
 - Monitor workforce composition by gender, age, and department.
 - Explore relationships between salary, tenure, and other factors.
 
-# Link of the Dataset: 
+## Link of the Dataset: 
 - <a href= "HR Dataset.xlsx"> HR Dataset</a>
 
-# KPIs for Bike Sales Dashboard Project
+## KPIs for HR Analytics Dashboard Project
 1. Average Salary: Displays the overall mean salary across all employees (e.g., $82,041.1).
 2. Average Age:Shows the mean age of employees (e.g., 41 years).
 3. Max Salary: Highlights the highest recorded salary (which is $168321.25).
@@ -42,13 +42,13 @@ The objective of this HR Interactive Dashboard is to provide a comprehensive ove
 - Added data labels and meaningful chart titles.
 - Positioned KPIs for easy visibility.
 
-# Dashboard
+## Dashboard
 - <a href= "HR Analytics Dashboard.png"> HR Analytics Dashboard</a>
 <img width="841" alt="HR Analytics Dashboard" src="https://github.com/user-attachments/assets/a53c8874-a72c-42b7-9c53-6054479f6586" />
 
 
 
-# Project Insights
+## Project Insights
 - Salary Concentration: Most employees earn between $40,000 and $100,000, as shown by the salary distribution histogram.
 - Gender Composition: The workforce consists of 55% Male and 45% Female, indicating near balance but worth monitoring for equity at senior levels.
 - Department Headcount: The Sales department is the largest, with 224 employees, highlighting where HR policies may have the greatest impact.
@@ -57,7 +57,7 @@ The objective of this HR Interactive Dashboard is to provide a comprehensive ove
 - Age Distribution: Majority of employees fall in the 30-39 and 40-44 age groups, pointing to a mid-career heavy workforce.
 
 
-# Conclusion
+## Conclusion
 The HR Interactive Dashboard successfully presents a high-level and detailed view of workforce demographics and compensation patterns. It equips HR leaders with the insights needed to:
 - Monitor and promote pay equity
 - Identify areas for diversity and inclusion initiatives
